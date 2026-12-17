@@ -245,3 +245,45 @@ p{
   transform: scale(1.08);
   transition: 0.3s;
 }
+
+header { 
+  background-color: #0F172A;
+  padding: 20px;
+  text-align: center;
+}
+
+nav a { 
+  color: white;
+  text-decoration: none;
+  font-size: 18px;
+  font-weight: bold;
+  margin: 0 20px;
+  transition: 0.3s;
+}
+nav a:hover { 
+  color: #38BDF8;
+}
+
+.logo { 
+  color: #38BDF8;
+  font-size: 28px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  text-align: center;
+}
+
+@media(max-width:600) {
+  header{ 
+    padding: 15px 10px;
+  }
+
+  .logo { 
+    font-size: 24px;
+  }
+  
+  nav a { 
+    display: inline-block;
+    margin: 8px 10px;
+    font-size: 16px;
+  }
+}
